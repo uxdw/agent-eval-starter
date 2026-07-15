@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Env / secrets
+.env
+*.local
+
+# Eval output
+runs/
+scorecard.json
+scorecard.md
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store

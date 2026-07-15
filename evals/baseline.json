@@ -1,0 +1,8 @@
+{
+  "metrics": {
+    "task_success": 0.95,
+    "tool_correctness": 1.0,
+    "schema_validity": 1.0,
+    "groundedness": 1.0
+  }
+}
