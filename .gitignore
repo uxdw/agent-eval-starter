@@ -23,3 +23,6 @@ scorecard.md
 .idea/
 .vscode/
 .DS_Store
+
+# never commit raw asciinema recordings — they can capture secrets
+*.cast
