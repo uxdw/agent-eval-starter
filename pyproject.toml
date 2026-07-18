@@ -1,0 +1,32 @@
+[project]
+name = "agent-eval-starter"
+version = "0.1.0"
+description = "Production-grade agent reliability: OpenTelemetry tracing + an eval harness that runs as CI. Vendor-neutral, framework-light."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Richard Atkins" }]
+keywords = ["llm", "ai-agents", "evaluation", "observability", "opentelemetry", "llmops"]
+dependencies = [
+    "pydantic>=2.5",
+    "opentelemetry-api>=1.20",
+    "opentelemetry-sdk>=1.20",
+]
+
+[project.optional-dependencies]
+claude = ["anthropic>=0.40"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+agent-eval = "agent_eval.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
