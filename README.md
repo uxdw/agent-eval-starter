@@ -1,5 +1,7 @@
 # agent-eval-starter
 
+![demo — evals as a CI gate: a green scorecard, then a seeded regression turns it red](docs/demo.gif)
+
 **Make an LLM agent's reliability measurable — and keep it that way.** A small,
 vendor-neutral, framework-light reference that wires a working agent together with
 **OpenTelemetry tracing**, an **eval harness**, and **guardrails**, so evals run
